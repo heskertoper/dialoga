@@ -1,0 +1,19 @@
+
+---
+
+## 🚀 Как загрузить на GitHub
+
+```bash
+# 1. Создайте папку и положите файлы
+mkdir telegram-auto-bot && cd telegram-auto-bot
+
+# 2. Инициализация git
+git init
+git add .
+git commit -m "Initial commit: Telegram auto bot"
+
+# 3. Создайте репозиторий на github.com (через веб-интерфейс)
+# 4. Подключите remote и пушьте
+git remote add origin https://github.com/ВАШ_ЛОГИН/telegram-auto-bot.git
+git branch -M main
+git push -u origin main

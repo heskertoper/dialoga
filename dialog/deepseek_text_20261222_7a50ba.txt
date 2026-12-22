@@ -1,0 +1,21 @@
+telegram-auto-bot/
+├── bot/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── database.py
+│   ├── handlers/
+│   │   ├── __init__.py
+│   │   ├── admin.py
+│   │   ├── moderation.py
+│   │   ├── fun.py
+│   │   ├── utility.py
+│   │   └── auto.py
+│   └── utils/
+│       ├── __init__.py
+│       └── filters.py
+├── main.py
+├── requirements.txt
+├── .env.example
+├── .gitignore
+├── README.md
+└── Dockerfile

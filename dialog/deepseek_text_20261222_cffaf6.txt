@@ -1,0 +1,9 @@
+telegram-auto-bot/
+├── bot/
+│   ├── config.py         # конфигурация
+│   ├── database.py       # SQLite слой
+│   └── handlers/         # роутеры команд
+├── main.py               # точка входа
+├── requirements.txt
+├── .env.example
+└── Dockerfile
